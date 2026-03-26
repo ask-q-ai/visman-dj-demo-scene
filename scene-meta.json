@@ -8,9 +8,9 @@
     "scene"
   ],
   "source": "flutter-embedded-demo",
-  "generatedAt": "2026-02-23T08:11:45.557246Z",
-  "sceneFile": "visman.json",
-  "objectCount": 63,
+  "generatedAt": "2026-02-28T03:08:02.859041Z",
+  "sceneFile": "scene.yaml",
+  "objectCount": 117,
   "hasPhysics": false,
   "has3D": false
 }
